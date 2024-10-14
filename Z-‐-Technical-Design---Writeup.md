@@ -1,6 +1,6 @@
 # Technical Design
 
-![Ledger](https://github.com/user-attachments/assets/80a9084e-9b73-4c65-9b67-e89dc18fdad7)
+![Ledger](https://github.com/user-attachments/assets/d2671c16-6d67-4e9c-9c1f-b9eeaee13b3d)
 
 ## Design
 
